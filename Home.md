@@ -1,6 +1,5 @@
 Welcome to the _Guo_ wiki! 
 
-We are still early in development now. List ideas here. 
 ## Userland docs
 * [[Janky install instructions|Installation]]
 * [[Guide to preview mode|Preview-mode]]
