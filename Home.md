@@ -4,7 +4,7 @@ Welcome to the _Guo_ wiki!
 * [[Janky install instructions|Installation]]
 * [[Guide to preview mode|Preview-mode]]
 * [[Average performance and timing|Performance-expectations]]
-* [[Using ipyrad on HPC|HPC/PBS setup]]
+* [[Using ipyrad on HPC|TORQUE_PBS SetUp]]
 
 ## TODO list and ideas
 * [[Install and Config|install-and-config]]
